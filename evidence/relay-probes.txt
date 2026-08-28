@@ -1,0 +1,119 @@
+﻿2026-08-29 00:15:06 watchdog: probe failed http=000 failcount=1
+2026-08-29 00:15:37 watchdog: relay recovered (failcount reset)
+2026-08-29 00:27:49 watchdog: probe failed http=000 failcount=1
+2026-08-29 00:28:22 watchdog: relay recovered (failcount reset)
+2026-08-29 00:31:58 watchdog: probe failed http=000 failcount=1
+2026-08-29 00:32:29 watchdog: probe failed http=000 failcount=2
+2026-08-29 00:32:59 watchdog: probe failed http=000 failcount=3
+2026-08-29 00:32:59 watchdog: relay DOWN (3 consecutive failures) 鈥?restarting tunnel
+2026-08-29 00:33:00 watchdog: tunnel started pid=30688
+2026-08-29 00:37:13 watchdog: probe failed http=000 failcount=1
+2026-08-29 00:37:43 watchdog: relay recovered (failcount reset)
+2026-08-29 00:38:47 watchdog: probe failed http=000 failcount=1
+2026-08-29 00:39:17 watchdog: relay recovered (failcount reset)
+2026-08-29 00:41:27 watchdog: probe failed http=000 failcount=1
+2026-08-29 00:41:57 watchdog: relay recovered (failcount reset)
+2026-08-29 00:49:13 watchdog: probe failed http=000 failcount=1
+2026-08-29 00:49:46 watchdog: relay recovered (failcount reset)
+2026-08-29 00:58:23 watchdog: probe failed http=000 failcount=1
+2026-08-29 00:58:53 watchdog: relay recovered (failcount reset)
+2026-08-29 01:05:02 watchdog: probe failed http=000 failcount=1
+2026-08-29 01:05:32 watchdog: relay recovered (failcount reset)
+2026-08-29 01:07:43 watchdog: probe failed http=000 failcount=1
+2026-08-29 01:08:13 watchdog: relay recovered (failcount reset)
+2026-08-29 01:11:56 watchdog: probe failed http=000 failcount=1
+2026-08-29 01:12:36 watchdog: probe failed http=000 failcount=2
+2026-08-29 01:13:10 watchdog: probe failed http=000 failcount=3
+2026-08-29 01:13:10 watchdog: relay DOWN (3 consecutive failures) 鈥?restarting tunnel
+2026-08-29 01:13:11 watchdog: killing stale tunnel pid 30688
+2026-08-29 01:13:12 watchdog: tunnel started pid=23316
+2026-08-29 01:35:32 watchdog: probe failed http=000 failcount=1
+2026-08-29 01:36:12 watchdog: probe failed http=000 failcount=2
+2026-08-29 01:36:47 watchdog: probe failed http=000 failcount=3
+2026-08-29 01:36:47 watchdog: relay DOWN (3 consecutive failures) 鈥?restarting tunnel
+2026-08-29 01:36:47 watchdog: killing stale tunnel pid 23316
+2026-08-29 01:36:48 watchdog: tunnel started pid=34372
+2026-08-29 01:44:03 watchdog: probe failed http=000 failcount=1
+2026-08-29 01:44:43 watchdog: probe failed http=000 failcount=2
+2026-08-29 01:45:23 watchdog: probe failed http=000 failcount=3
+2026-08-29 01:45:23 watchdog: relay DOWN (3 consecutive failures) 鈥?restarting tunnel
+2026-08-29 01:45:23 watchdog: killing stale tunnel pid 34372
+2026-08-29 01:45:24 watchdog: tunnel started pid=29324
+2026-08-29 01:46:04 watchdog: probe failed http=000 failcount=1
+2026-08-29 01:46:44 watchdog: probe failed http=000 failcount=2
+2026-08-29 01:47:24 watchdog: probe failed http=000 failcount=3
+2026-08-29 01:47:24 watchdog: relay DOWN (3 consecutive failures) 鈥?restarting tunnel
+2026-08-29 01:47:25 watchdog: killing stale tunnel pid 29324
+2026-08-29 01:47:26 watchdog: tunnel started pid=37620
+2026-08-29 01:48:06 watchdog: probe failed http=000 failcount=1
+2026-08-29 01:48:46 watchdog: probe failed http=000 failcount=2
+2026-08-29 01:49:26 watchdog: probe failed http=000 failcount=3
+2026-08-29 01:49:26 watchdog: relay DOWN (3 consecutive failures) 鈥?restarting tunnel
+2026-08-29 01:49:26 watchdog: killing stale tunnel pid 37620
+2026-08-29 01:49:27 watchdog: tunnel started pid=2808
+2026-08-29 01:50:07 watchdog: probe failed http=000 failcount=1
+2026-08-29 01:50:47 watchdog: probe failed http=000 failcount=2
+2026-08-29 01:51:27 watchdog: probe failed http=000 failcount=3
+2026-08-29 01:51:27 watchdog: relay DOWN (3 consecutive failures) 鈥?restarting tunnel
+2026-08-29 01:51:27 watchdog: killing stale tunnel pid 2808
+2026-08-29 01:51:28 watchdog: tunnel started pid=22208
+2026-08-29 01:52:06 watchdog: probe failed http=000 failcount=1
+2026-08-29 01:52:37 watchdog: probe failed http=000 failcount=2
+2026-08-29 01:53:07 watchdog: probe failed http=000 failcount=3
+2026-08-29 01:53:07 watchdog: relay DOWN (3 consecutive failures) 鈥?restarting tunnel
+2026-08-29 01:53:08 watchdog: tunnel started pid=26980
+2026-08-29 01:53:48 watchdog: probe failed http=000 failcount=1
+2026-08-29 01:54:29 watchdog: probe failed http=000 failcount=2
+2026-08-29 01:55:09 watchdog: probe failed http=000 failcount=3
+2026-08-29 01:55:09 watchdog: relay DOWN (3 consecutive failures) 鈥?restarting tunnel
+2026-08-29 01:55:09 watchdog: killing stale tunnel pid 26980
+2026-08-29 01:55:10 watchdog: tunnel started pid=29812
+2026-08-29 01:55:50 watchdog: probe failed http=000 failcount=1
+2026-08-29 01:56:21 watchdog: probe failed http=000 failcount=2
+2026-08-29 01:56:51 watchdog: probe failed http=000 failcount=3
+2026-08-29 01:56:51 watchdog: relay DOWN (3 consecutive failures) 鈥?restarting tunnel
+2026-08-29 01:56:52 watchdog: tunnel started pid=36540
+2026-08-29 02:07:30 watchdog: probe failed http=000 failcount=1
+2026-08-29 02:08:02 watchdog: probe failed http=000 failcount=2
+2026-08-29 02:08:34 watchdog: probe failed http=000 failcount=3
+2026-08-29 02:08:34 watchdog: relay DOWN (3 consecutive failures) 鈥?restarting tunnel
+2026-08-29 02:08:34 watchdog: killing stale tunnel pid 36540
+2026-08-29 02:08:35 watchdog: tunnel started pid=2816
+2026-08-29 02:09:07 watchdog: probe failed http=000 failcount=1
+2026-08-29 02:09:39 watchdog: probe failed http=000 failcount=2
+2026-08-29 02:10:12 watchdog: probe failed http=000 failcount=3
+2026-08-29 02:10:12 watchdog: relay DOWN (3 consecutive failures) 鈥?restarting tunnel
+2026-08-29 02:10:12 watchdog: killing stale tunnel pid 2816
+2026-08-29 02:10:13 watchdog: tunnel started pid=36420
+2026-08-29 02:10:48 watchdog: probe failed http=000 failcount=1
+2026-08-29 02:11:20 watchdog: probe failed http=000 failcount=2
+2026-08-29 02:11:52 watchdog: probe failed http=000 failcount=3
+2026-08-29 02:11:52 watchdog: relay DOWN (3 consecutive failures) 鈥?restarting tunnel
+2026-08-29 02:11:52 watchdog: killing stale tunnel pid 36420
+2026-08-29 02:11:53 watchdog: tunnel started pid=37520
+2026-08-29 02:12:26 watchdog: probe failed http=000 failcount=1
+2026-08-29 02:12:58 watchdog: probe failed http=000 failcount=2
+2026-08-29 02:13:30 watchdog: probe failed http=000 failcount=3
+2026-08-29 02:13:30 watchdog: relay DOWN (3 consecutive failures) 鈥?restarting tunnel
+2026-08-29 02:13:30 watchdog: killing stale tunnel pid 37520
+2026-08-29 02:13:31 watchdog: tunnel started pid=10532
+2026-08-29 02:26:13 watchdog: probe failed http=000 failcount=1
+2026-08-29 02:26:45 watchdog: probe failed http=000 failcount=2
+2026-08-29 02:27:17 watchdog: probe failed http=000 failcount=3
+2026-08-29 02:27:17 watchdog: relay DOWN (3 consecutive failures) 鈥?restarting tunnel
+2026-08-29 02:27:17 watchdog: killing stale tunnel pid 10532
+2026-08-29 02:27:18 watchdog: tunnel started pid=8944
+2026-08-29 02:27:53 watchdog: probe failed http=000 failcount=1
+2026-08-29 02:28:25 watchdog: probe failed http=000 failcount=2
+2026-08-29 02:28:57 watchdog: probe failed http=000 failcount=3
+2026-08-29 02:28:57 watchdog: relay DOWN (3 consecutive failures) 鈥?restarting tunnel
+2026-08-29 02:28:58 watchdog: killing stale tunnel pid 8944
+2026-08-29 02:28:59 watchdog: tunnel started pid=35608
+2026-08-29 02:29:31 watchdog: probe failed http=000 failcount=1
+2026-08-29 02:30:01 watchdog: relay recovered (failcount reset)
+2026-08-29 02:31:06 watchdog: probe failed http=000 failcount=1
+2026-08-29 02:31:36 watchdog: relay recovered (failcount reset)
+2026-08-29 02:43:18 watchdog: probe failed http=000 failcount=1
+2026-08-29 02:43:48 watchdog: relay recovered (failcount reset)
+2026-08-29 02:46:25 watchdog: probe failed http=000 failcount=1
+2026-08-29 02:46:55 watchdog: relay recovered (failcount reset)

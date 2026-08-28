@@ -1,0 +1,19 @@
+[2026-08-28 18:40:45] apply() started intervalMs=60000 soft=8388608 hard=10485760 keepSub=50 keepMain=400 dryRun=false
+[2026-08-28 18:42:29] apply() started intervalMs=60000 soft=8388608 hard=10485760 keepSub=50 keepMain=400 dryRun=false
+[2026-08-28 18:44:12] apply() started intervalMs=60000 soft=8388608 hard=10485760 keepSub=50 keepMain=400 dryRun=false
+[2026-08-28 18:44:12] tool registered: projcache_evict
+[2026-08-28 18:44:12] setInterval FAILED: Error: cannot get property "timer" without inject
+[2026-08-28 18:44:12] mount sweep scheduled
+[2026-08-28 18:44:28] [projcache-lru] mount；记录 6（孤儿 0 / 子代理 0 / 普通 6 / 活会话 6）；估算 10.09 MB，实际文件 6.08 MB；本轮淘汰 0 条：孤儿 0 / 子代理 0 / 普通 0；淘汰后估算 10.09 MB（软目标 8.00 MB / 硬顶 10.00 MB）
+[2026-08-28 18:45:32] apply() started intervalMs=60000 soft=8388608 hard=10485760 keepSub=50 keepMain=400 dryRun=false
+[2026-08-28 18:45:33] tool registered: projcache_evict
+[2026-08-28 18:45:33] timer registered
+[2026-08-28 18:45:33] mount sweep scheduled
+[2026-08-28 18:45:48] [projcache-lru] mount；记录 6（孤儿 0 / 子代理 0 / 普通 6 / 活会话 6）；估算 6.73 MB，实际文件 6.09 MB；本轮淘汰 0 条：孤儿 0 / 子代理 0 / 普通 0；淘汰后估算 6.73 MB（软目标 8.00 MB / 硬顶 10.00 MB）
+[2026-08-28 18:46:33] [projcache-lru] timer；记录 6（孤儿 0 / 子代理 0 / 普通 6 / 活会话 6）；估算 6.85 MB，实际文件 6.15 MB；本轮淘汰 0 条：孤儿 0 / 子代理 0 / 普通 0；淘汰后估算 6.85 MB（软目标 8.00 MB / 硬顶 10.00 MB）
+[2026-08-28 18:47:33] [projcache-lru] timer；记录 6（孤儿 0 / 子代理 0 / 普通 6 / 活会话 6）；估算 6.85 MB，实际文件 6.16 MB；本轮淘汰 0 条：孤儿 0 / 子代理 0 / 普通 0；淘汰后估算 6.85 MB（软目标 8.00 MB / 硬顶 10.00 MB）
+[2026-08-28 18:48:33] [projcache-lru] timer；记录 7（孤儿 0 / 子代理 1 / 普通 6 / 活会话 7）；估算 8.98 MB，实际文件 8.07 MB；本轮淘汰 0 条：孤儿 0 / 子代理 0 / 普通 0；淘汰后估算 8.98 MB（软目标 8.00 MB / 硬顶 10.00 MB）
+[2026-08-28 18:49:34] [projcache-lru] timer；记录 7（孤儿 0 / 子代理 1 / 普通 6 / 活会话 7）；估算 8.99 MB，实际文件 8.08 MB；本轮淘汰 0 条：孤儿 0 / 子代理 0 / 普通 0；淘汰后估算 8.99 MB（软目标 8.00 MB / 硬顶 10.00 MB）
+[2026-08-28 18:50:34] [projcache-lru] timer；记录 7（孤儿 0 / 子代理 1 / 普通 6 / 活会话 7）；估算 8.99 MB，实际文件 8.09 MB；本轮淘汰 0 条：孤儿 0 / 子代理 0 / 普通 0；淘汰后估算 8.99 MB（软目标 8.00 MB / 硬顶 10.00 MB）
+[2026-08-28 18:51:33] [projcache-lru] timer；记录 7（孤儿 0 / 子代理 1 / 普通 6 / 活会话 7）；估算 9.00 MB，实际文件 8.10 MB；本轮淘汰 0 条：孤儿 0 / 子代理 0 / 普通 0；淘汰后估算 9.00 MB（软目标 8.00 MB / 硬顶 10.00 MB）
+[2026-08-28 18:52:33] [projcache-lru] timer；记录 7（孤儿 0 / 子代理 1 / 普通 6 / 活会话 7）；估算 9.01 MB，实际文件 8.11 MB；本轮淘汰 0 条：孤儿 0 / 子代理 0 / 普通 0；淘汰后估算 9.01 MB（软目标 8.00 MB / 硬顶 10.00 MB）
